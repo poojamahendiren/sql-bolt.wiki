@@ -1,2 +1,2 @@
 Welcome to the sql-bolt wiki!
-![my-sql1](https://user-images.githubusercontent.com/108868059/195320031-1db9d4e5-3ed2-4fcc-bc67-a7df881ef320.PNG)
+![my-sql-bolt](https://user-images.githubusercontent.com/108868059/195613310-c81bedee-14ea-4fa7-9498-f1f8318e6497.JPG)
